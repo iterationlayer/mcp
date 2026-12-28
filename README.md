@@ -2,6 +2,8 @@ The Iteration Layer API includes a built-in [Model Context Protocol (MCP)](https
 
 ## Server Endpoint
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-iterationlayer-mcp-1618ce28/badge.svg)](https://www.tensorblock.co/mcp/servers/github-iterationlayer-mcp-1618ce28)
+
 The MCP server is available via Streamable HTTP transport:
 
 ```
